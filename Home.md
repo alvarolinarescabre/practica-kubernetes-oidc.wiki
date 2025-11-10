@@ -14,8 +14,6 @@
 
 ### Paso 1: Instalar Krew y el plugin `oidc-login`
 
-(Este paso es idéntico al anterior. Si ya lo hiciste, puedes saltarlo).
-
 **1. Instalar Krew (para Linux/macOS):**
 
 ```bash
